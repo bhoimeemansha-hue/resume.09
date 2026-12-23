@@ -1,0 +1,377 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Poppins, sans-serif;
+  background-color: #fbf5ee;
+  color: #2b2024;
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+section {
+  padding: 90px 8%;
+}
+
+/* ---------- Navigation bar ---------- */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 6%;
+  background-color: #fbf5ee;
+  border-bottom: 1px solid #c9a24b;
+}
+
+nav .logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #7a1f3d;
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  font-size: 14px;
+}
+
+nav ul a:hover {
+  color: #7a1f3d;
+}
+
+/* ---------- Hero (top section) ---------- */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #4a0f24, #7a1f3d);
+  color: white;
+}
+
+.hero .tag {
+  color: #c9a24b;
+  letter-spacing: 3px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: 80px;
+  line-height: 1.1;
+  margin: 14px 0;
+}
+
+.hero h1 span {
+  color: #c9a24b;
+  font-style: italic;
+}
+
+.hero p {
+  max-width: 500px;
+  font-weight: 300;
+}
+
+/* ---------- Buttons ---------- */
+.btns {
+  margin-top: 30px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 28px;
+  border: 1px solid #c9a24b;
+  border-radius: 30px;
+}
+
+.btn.fill {
+  background-color: #c9a24b;
+  color: #4a0f24;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* ---------- Section headings ---------- */
+.title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.title small {
+  color: #c9a24b;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.title h2 {
+  font-size: 38px;
+  color: #7a1f3d;
+}
+
+.title h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #c9a24b;
+  margin: 10px auto 0;
+}
+
+/* ---------- About ---------- */
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 40px;
+  align-items: center;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.photo {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7a1f3d, #c9a24b);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 70px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.fact {
+  background-color: white;
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.fact b {
+  display: block;
+  font-size: 24px;
+  color: #7a1f3d;
+}
+
+.fact span {
+  font-size: 12px;
+}
+
+/* ---------- Light background sections ---------- */
+.alt {
+  background-color: #f3e7dc;
+}
+
+/* ---------- Education timeline ---------- */
+.timeline {
+  max-width: 750px;
+  margin: auto;
+  border-left: 3px solid #c9a24b;
+  padding-left: 30px;
+}
+
+.tl {
+  position: relative;
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.tl::before {
+  content: "";
+  position: absolute;
+  left: -42px;
+  top: 25px;
+  width: 16px;
+  height: 16px;
+  background-color: #7a1f3d;
+  border-radius: 50%;
+}
+
+.tl em {
+  color: #c9a24b;
+  font-style: normal;
+  font-size: 13px;
+}
+
+.tl h3 {
+  color: #7a1f3d;
+  font-size: 18px;
+}
+
+.tl p {
+  font-size: 14px;
+}
+
+/* ---------- Skill bars ---------- */
+.bar {
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+.bar div {
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+.track {
+  height: 8px;
+  background-color: #e8d9c8;
+  border-radius: 8px;
+  margin-top: 4px;
+}
+
+.level {
+  height: 8px;
+  background-color: #7a1f3d;
+  border-radius: 8px;
+}
+
+/* ---------- Chips (small tags) ---------- */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.chip {
+  padding: 8px 18px;
+  background-color: white;
+  border: 1px solid #c9a24b;
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+.chip:hover {
+  background-color: #7a1f3d;
+  color: white;
+}
+
+/* ---------- Achievement cards ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 14px;
+  border-top: 4px solid #c9a24b;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card .ic {
+  font-size: 30px;
+}
+
+.card h3 {
+  color: #7a1f3d;
+  margin: 6px 0;
+}
+
+.card p {
+  font-size: 14px;
+}
+
+/* ---------- Kathak section ---------- */
+.kathak {
+  background: linear-gradient(135deg, #4a0f24, #7a1f3d);
+  color: white;
+  text-align: center;
+}
+
+.kathak h2 {
+  font-size: 40px;
+  color: #c9a24b;
+}
+
+.kathak p {
+  max-width: 650px;
+  margin: 14px auto;
+  font-weight: 300;
+}
+
+/* ---------- Contact and footer ---------- */
+.contact {
+  text-align: center;
+}
+
+.contact .links {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #4a0f24;
+  color: #e8d9c8;
+  font-size: 13px;
+}
+
+/* ---------- Mobile screens ---------- */
+@media (max-width: 800px) {
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    display: none;
+  }
+
+  .photo {
+    max-width: 240px;
+    margin: auto;
+  }
+
+  .hero h1 {
+    font-size: 50px;
+  }
+}
